@@ -7,6 +7,18 @@ This project is designed to monitor a person's basic health readings remotely us
 
 An Arduino Uno processes the sensor readings, while an ESP8266 Wi-Fi module sends the data to the Blynk cloud platform for remote monitoring. An LCD also displays the readings locally.
 
+## My Contributions
+
+I actively contributed to the design, development and implementation of this project. My responsibilities included:
+
+- Assembling the hardware components and connecting the sensors.
+- Programming the Arduino Uno using the Arduino IDE.
+- Integrating the LM35 temperature sensor and MAX30100 heart rate and SpO2 sensor.
+- Configuring the ESP8266 Wi-Fi module for cloud communication.
+- Setting up the Blynk IoT dashboard for remote monitoring.
+- Integrating the LCD for displaying health readings locally.
+- Testing the system, troubleshooting issues and documenting the project.
+
 ## Project Documentation
 
 Explore the supporting documentation for this project:
