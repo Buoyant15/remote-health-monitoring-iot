@@ -19,3 +19,9 @@ Explore the supporting documentation for this project:
 - I2C LCD Display
 - Blynk IoT Platform
 - Arduino IDE
+
+## Device Demonstration
+
+Watch the Remote Health Monitoring IoT device demonstration:
+
+[View Device Demonstration Video](videos/Remote_Health_Monitoring_Device_Demonstration.mov.mov)
