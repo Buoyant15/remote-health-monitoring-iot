@@ -1,6 +1,12 @@
 # remote-health-monitoring-iot
 An IoT-based remote health monitoring project using Arduino, ESP8266, health sensors and Blynk cloud integration.
 
+## Project Overview
+
+This project is designed to monitor a person's basic health readings remotely using IoT technology. It uses an LM35 temperature sensor to measure body temperature and a MAX30100 sensor to monitor heart rate and blood oxygen saturation (SpO2).
+
+An Arduino Uno processes the sensor readings, while an ESP8266 Wi-Fi module sends the data to the Blynk cloud platform for remote monitoring. An LCD also displays the readings locally.
+
 ## Project Documentation
 
 Explore the supporting documentation for this project:
